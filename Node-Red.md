@@ -1,5 +1,5 @@
 ## UI
-http://<ip>:<port>/ui
+http://ip:port/ui
 
 
 ## Extensions
